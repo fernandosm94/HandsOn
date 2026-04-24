@@ -1,0 +1,8 @@
+Standard Method (All Versions)
+
+	Open SQL Server Management Studio.
+	Navigate to the Tools menu and select Options.
+	In the Options window, expand the Text Editor node in the left-hand pane.
+	Expand Transact-SQL and select General.
+	Alternatively, if you want line numbers for all languages (like XML or JSON), select All Languages > General.
+	In the right-hand panel, under the Display section, check the box for Line numbers.
